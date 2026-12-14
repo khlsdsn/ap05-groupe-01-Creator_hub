@@ -1,0 +1,337 @@
+/* Creator Hub - style du site (inspiré du template Breezed) */
+
+/* ----- Base ----- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Raleway, Arial, sans-serif;
+  color: #777;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  color: #1e1e1e;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ----- Mise en page (colonnes) ----- */
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.row>div {
+  padding: 0 15px;
+}
+
+.col-lg-3,
+.col-lg-4,
+.col-lg-6,
+.col-lg-8,
+.col-12 {
+  width: 100%;
+}
+
+.text-center {
+  text-align: center;
+}
+
+@media (min-width: 600px) {
+  .col-lg-3 {
+    width: 50%;
+  }
+}
+
+@media (min-width: 992px) {
+  .col-lg-3 {
+    width: 25%;
+  }
+
+  .col-lg-4 {
+    width: 33.33%;
+  }
+
+  .col-lg-6 {
+    width: 50%;
+  }
+
+  .col-lg-8 {
+    width: 66.66%;
+  }
+
+  .offset-lg-2 {
+    margin-left: 16.66%;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 991px) {
+  .col-md-6 {
+    width: 50%;
+  }
+}
+
+/* ----- En-tête ----- */
+header {
+  background: #339b9e;
+}
+
+header .container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.logo img {
+  height: 45px;
+  vertical-align: middle;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  display: block;
+  padding: 25px 14px;
+  color: #fff;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: #242222;
+}
+
+/* sous-menu : apparaît quand on passe la souris */
+.has-sub {
+  position: relative;
+}
+
+.has-sub ul {
+  display: none;
+  position: absolute;
+  left: 0;
+  width: 200px;
+  background: #1e1e1e;
+  z-index: 10;
+}
+
+.has-sub:hover ul {
+  display: block;
+}
+
+.has-sub ul a {
+  padding: 12px 14px;
+}
+
+/* ----- Bannière ----- */
+.page-banner {
+  padding: 80px 0;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.55);
+}
+
+.page-banner h1 {
+  color: #fff;
+  font-size: 40px;
+}
+
+.page-banner p {
+  color: #fff;
+  font-size: 17px;
+}
+
+.page-banner.home {
+  padding: 150px 0;
+}
+
+/* ----- Sections ----- */
+.section {
+  padding: 60px 0 0;
+}
+
+.section:last-of-type {
+  padding-bottom: 60px;
+}
+
+.section-heading {
+  margin-bottom: 30px;
+}
+
+.section-heading h6 {
+  margin: 0;
+  text-transform: uppercase;
+  color: #1e1e1e;
+}
+
+.section-heading h2 {
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.lead-text p {
+  font-size: 16px;
+  line-height: 28px;
+}
+
+p {
+  line-height: 25px;
+}
+
+/* ----- Cartes ----- */
+.card-link {
+  display: block;
+  margin-bottom: 30px;
+  color: inherit;
+  border: 1px solid #ddd;
+}
+
+.card-link img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.card-link.logo-card img {
+  object-fit: contain;
+  padding: 20px;
+}
+
+.card-body {
+  padding: 15px 20px;
+}
+
+.card-link h4 {
+  margin-bottom: 8px;
+}
+
+/* ----- Images ----- */
+.figure {
+  margin: 0 0 30px;
+}
+
+.figure img {
+  width: 100%;
+  display: block;
+}
+
+.figure figcaption {
+  font-size: 13px;
+  padding-top: 6px;
+}
+
+/* ----- Équipe ----- */
+.person {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.person img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.person .role {
+  display: block;
+  font-weight: bold;
+  color: #1e1e1e;
+  margin: 4px 0;
+}
+
+.person p {
+  font-size: 13px;
+  margin: 0;
+}
+
+/* ----- Pages entreprises et contact ----- */
+.company-logo {
+  max-width: 260px;
+}
+
+.back-link,
+.text-button-icon {
+  color: #1e1e1e;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}
+
+.main-button-icon {
+  padding: 12px 25px;
+  border: none;
+  background: #1e1e1e;
+  color: #fff;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* ----- Pied de page ----- */
+footer {
+  padding: 30px 0;
+  background: #339b9e;
+}
+
+footer p {
+  margin: 0;
+  color: #fff;
+  font-size: 14px;
+}
+
+footer a {
+  color: #fff;
+}

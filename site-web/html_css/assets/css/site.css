@@ -1,0 +1,52 @@
+/* Styles propres au site Creator Hub (complète templatemo-breezed.css) */
+.header-area .main-nav .logo img { height: 48px; vertical-align: middle; margin-right: 10px; }
+.header-area .main-nav .logo span { vertical-align: middle; }
+.background-header .main-nav .logo { color: #1e1e1e; }
+
+.page-banner { position: relative; padding: 170px 0 90px; color: #fff; text-align: center;
+  background-size: cover; background-position: center; }
+.page-banner:before { content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: rgba(0,0,0,0.55); }
+.page-banner .container { position: relative; }
+.page-banner h1 { font-size: 42px; font-weight: 800; letter-spacing: 1px; color: #fff; }
+.page-banner p { color: #fff; font-size: 17px; margin-top: 15px; }
+.page-banner.home { padding: 230px 0 160px; }
+
+.section { padding: 80px 0 0; }
+.section:last-of-type { padding-bottom: 80px; }
+.section-heading { margin-bottom: 40px; }
+.section-heading h6 { color: #1e1e1e; }
+.lead-text p { font-size: 16px; line-height: 28px; }
+
+.card-link { display: block; background: #fff; border-radius: 6px; overflow: hidden; margin-bottom: 30px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.12); color: inherit; }
+.card-link img { width: 100%; height: 220px; object-fit: cover; display: block; }
+.card-link.logo-card img { object-fit: contain; padding: 25px; background: #fff; }
+.card-link .card-body { padding: 20px 25px 25px; }
+.card-link h4 { font-size: 19px; font-weight: 700; color: #1e1e1e; margin-bottom: 10px; }
+
+.figure { margin-bottom: 30px; }
+.figure img { width: 100%; border-radius: 6px; display: block; }
+.figure figcaption { font-size: 13px; color: #777; padding-top: 8px; }
+
+.stats { text-align: center; }
+.stats strong { display: block; font-size: 46px; font-weight: 800; color: #1e1e1e; }
+.stats span { text-transform: uppercase; font-size: 13px; letter-spacing: 1px; color: #777; }
+
+.person { text-align: center; margin-bottom: 35px; }
+.person img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 6px; display: block; margin-bottom: 12px; }
+.person h4 { font-size: 17px; font-weight: 700; color: #1e1e1e; }
+.person .role { display: block; font-size: 13px; font-weight: 600; color: #1e1e1e; margin: 4px 0 6px; }
+.person p { font-size: 13px; line-height: 21px; margin: 0; }
+
+.company-logo { max-width: 260px; max-height: 160px; width: auto; height: auto; }
+.contact-list li { margin-bottom: 14px; font-size: 15px; color: #555; }
+.contact-form input, .contact-form textarea { width: 100%; padding: 12px 15px; margin-bottom: 15px;
+  border: 1px solid #ddd; border-radius: 4px; font-family: inherit; }
+.back-link { display: inline-block; margin-top: 10px; }
+.subnav-note { font-size: 13px; color: #999; }
+
+footer { padding: 30px 0; }
+footer .left-text-content p, footer .right-text-content p { margin: 0; }
+@media (max-width: 991px) {
+  .page-banner h1 { font-size: 30px; }
+  }
